@@ -1,0 +1,42 @@
+{
+  "category": "smart_building",
+  "last_reviewed": "2026-12-15",
+  "sources": {},
+  "entries": [
+    {
+      "id": "architecture",
+      "title": "System architecture layers",
+      "keywords": ["architecture", "design", "layers", "system"],
+      "content": "A smart building system can be split into field devices, networks, controllers, and user interfaces or analytics. Core functions should keep working if the cloud or internet fails.",
+      "source": null
+    },
+    {
+      "id": "bacnet",
+      "title": "BACnet",
+      "keywords": ["bacnet", "bms", "hvac"],
+      "content": "BACnet is a standard protocol for building automation, commonly used by building management systems to integrate HVAC and other services.",
+      "source": null
+    },
+    {
+      "id": "modbus",
+      "title": "Modbus",
+      "keywords": ["modbus", "rs-485", "rtu", "meter"],
+      "content": "Modbus is a simple protocol used by energy meters and industrial equipment. Modbus RTU typically runs over RS-485, and Modbus TCP over Ethernet.",
+      "source": null
+    },
+    {
+      "id": "dali",
+      "title": "DALI lighting control",
+      "keywords": ["dali", "lighting", "driver"],
+      "content": "DALI is a digital lighting control standard (IEC 62386) with addressable drivers. A basic DALI bus supports up to 64 control gear addresses.",
+      "source": null
+    },
+    {
+      "id": "security",
+      "title": "Network security",
+      "keywords": ["security", "vlan", "password", "firmware"],
+      "content": "Put IoT devices on a separate network or VLAN, change default passwords, keep firmware updated and avoid exposing controllers directly to the internet.",
+      "source": null
+    }
+  ]
+}

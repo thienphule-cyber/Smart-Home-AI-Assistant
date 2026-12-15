@@ -1,0 +1,60 @@
+{
+  "category": "protocols",
+  "last_reviewed": "2026-12-15",
+  "sources": {
+    "csa_matter": "https://handbook.buildwithmatter.com/specification/",
+    "homey": "https://homey.app/en-us/wiki/smart-home-protocols",
+    "cedia": "https://cedia.org/smart-home-professionals/news/which-smart-home-protocol-is-best-for-installers/"
+  },
+  "entries": [
+    {
+      "id": "matter",
+      "title": "Matter",
+      "keywords": ["matter", "interoperability", "csa"],
+      "content": "Matter is an application-layer smart home standard from the Connectivity Standards Alliance. It mainly runs over Wi-Fi, Ethernet or Thread. Version 1.6 was released in June 2026. Device and app support for new versions can lag behind the specification.",
+      "source": "csa_matter"
+    },
+    {
+      "id": "thread",
+      "title": "Thread",
+      "keywords": ["thread", "border router", "mesh"],
+      "content": "Thread is a low-power IPv6 mesh network on 2.4 GHz. It needs a Thread Border Router to reach the home network. Matter devices can use Thread as their transport.",
+      "source": "cedia"
+    },
+    {
+      "id": "zigbee",
+      "title": "Zigbee",
+      "keywords": ["zigbee", "hub", "mesh", "2.4ghz"],
+      "content": "Zigbee is a low-power mesh protocol on 2.4 GHz that needs a hub. Mains-powered devices usually act as repeaters. Wi-Fi traffic can interfere, so choose channels carefully.",
+      "source": "homey"
+    },
+    {
+      "id": "zwave",
+      "title": "Z-Wave",
+      "keywords": ["z-wave", "zwave", "sub-ghz"],
+      "content": "Z-Wave is a sub-GHz mesh protocol with mandatory certification. Australia and New Zealand use 921.42 MHz. Devices and controllers must match the same region.",
+      "source": "homey"
+    },
+    {
+      "id": "wifi",
+      "title": "Wi-Fi",
+      "keywords": ["wifi", "wi-fi", "wlan"],
+      "content": "Wi-Fi devices connect to the router without a separate radio hub. They use more power than Zigbee, Z-Wave or Thread, so they are usually mains powered.",
+      "source": "homey"
+    },
+    {
+      "id": "knx",
+      "title": "KNX",
+      "keywords": ["knx", "bus", "wired", "building automation"],
+      "content": "KNX is an open building automation standard, most often wired using a twisted-pair bus. It suits new builds and major renovations and is configured with the ETS software.",
+      "source": null
+    },
+    {
+      "id": "enocean",
+      "title": "EnOcean",
+      "keywords": ["enocean", "battery-free", "energy harvesting"],
+      "content": "EnOcean is a wireless technology for energy-harvesting devices such as battery-free switches and sensors. Check that the radio frequency suits the country of installation.",
+      "source": null
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+:root {
+  color-scheme: light;
+  --bg: #f6f7f5;
+  --surface: #ffffff;
+  --text: #17201c;
+  --muted: #5b6761;
+  --line: #dde2de;
+  --accent: #0f6b52;
+  --on-accent: #ffffff;
+  --soft: #e6f0ec;
+  --danger: #a3341f;
+  --radius: 10px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #101412;
+    --surface: #181e1b;
+    --text: #e8edea;
+    --muted: #9aa8a1;
+    --line: #2a332f;
+    --accent: #5cc9a4;
+    --on-accent: #08231a;
+    --soft: #1d2b26;
+    --danger: #ff9d88;
+  }
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+html, body { height: 100%; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font: 15px/1.65 "Be Vietnam Pro", system-ui, sans-serif;
+}
+
+button, textarea { font: inherit; color: inherit; }
+
+button {
+  cursor: pointer;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  background: none;
+  padding: 8px 14px;
+  transition: background-color .15s, border-color .15s;
+}
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.app { display: grid; grid-template-columns: 240px 1fr; height: 100dvh; }
+
+.side {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px 16px;
+  border-right: 1px solid var(--line);
+}
+
+.brand { display: grid; padding: 0 12px; }
+.brand strong { font-weight: 600; }
+.brand span, .status, .note { color: var(--muted); font-size: 12.5px; }
+
+.modes { display: grid; gap: 4px; }
+.modes button { text-align: left; }
+.modes button:hover { background: var(--soft); }
+.modes button[aria-pressed="true"] { background: var(--soft); color: var(--accent); font-weight: 600; }
+
+.ghost { border-color: var(--line); }
+.ghost:hover { border-color: var(--accent); }
+
+.status { margin-top: auto; padding: 0 12px; }
+.status.bad { color: var(--danger); }
+
+main { display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+.scroll { flex: 1; overflow-y: auto; }
+.column { width: min(720px, 100% - 32px); margin-inline: auto; }
+
+.empty { padding-top: 14vh; }
+.empty h1 { font-size: clamp(24px, 4vw, 32px); font-weight: 600; letter-spacing: -.02em; }
+.empty p { color: var(--muted); margin-top: 8px; }
+
+.examples { display: grid; margin-top: 32px; border-top: 1px solid var(--line); }
+.examples button {
+  text-align: left;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  padding: 14px 0;
+}
+.examples button:hover { color: var(--accent); }
+
+.log { display: grid; gap: 24px; padding: 32px 0; }
+.msg { min-width: 0; overflow-wrap: anywhere; }
+.msg.user {
+  justify-self: end;
+  max-width: 85%;
+  background: var(--soft);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  white-space: pre-wrap;
+}
+.msg.pending { color: var(--muted); }
+.msg p, .msg ul, .msg ol, .msg pre, .msg h3 { margin-bottom: 12px; }
+.msg ul, .msg ol { padding-left: 22px; }
+.msg h3 { font-size: 16px; }
+.msg code { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; }
+.msg pre {
+  overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 12px;
+}
+
+.msg details { font-size: 13px; color: var(--muted); }
+.msg summary { cursor: pointer; }
+.msg a { color: var(--accent); }
+.error { color: var(--danger); }
+
+.dock { padding-bottom: 12px; }
+.composer {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 8px;
+}
+.composer:focus-within { border-color: var(--accent); }
+.composer textarea {
+  flex: 1;
+  resize: none;
+  border: 0;
+  background: none;
+  outline: none;
+  max-height: 180px;
+  padding: 8px;
+}
+#send { background: var(--accent); color: var(--on-accent); font-weight: 600; }
+.note { margin-top: 8px; text-align: center; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+@media (max-width: 720px) {
+  .app { grid-template-columns: 1fr; grid-template-rows: auto minmax(0, 1fr); }
+  .side { flex-flow: row wrap; align-items: center; gap: 8px; padding: 12px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .brand { width: 100%; }
+  .modes { display: flex; }
+  .status { width: 100%; margin: 0; }
+  .empty { padding-top: 32px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

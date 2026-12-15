@@ -1,0 +1,49 @@
+{
+  "category": "devices",
+  "last_reviewed": "2026-12-15",
+  "sources": {},
+  "entries": [
+    {
+      "id": "hub",
+      "title": "Smart home hub",
+      "keywords": ["hub", "controller", "gateway"],
+      "content": "A hub connects devices and runs automations. Check which protocols it supports and whether automations still work without internet.",
+      "source": null
+    },
+    {
+      "id": "smart_switch",
+      "title": "Smart switches and relay modules",
+      "keywords": ["switch", "relay", "neutral", "light"],
+      "content": "Smart switches and in-wall relays control lights or appliances. Many need a neutral wire. Check load rating, load type and wall box space. A licensed electrician must install mains-wired models.",
+      "source": null
+    },
+    {
+      "id": "dimmer",
+      "title": "Smart dimmers",
+      "keywords": ["dimmer", "led", "flicker"],
+      "content": "Dimmers must be compatible with the lamp or driver. Check that LED loads are dimmable and within the minimum and maximum load, otherwise flicker may occur.",
+      "source": null
+    },
+    {
+      "id": "sensors",
+      "title": "Sensors",
+      "keywords": ["sensor", "motion", "presence", "temperature", "door", "leak"],
+      "content": "Common sensors detect motion, presence, door or window state, temperature, humidity and water leaks. PIR sensors detect movement, while mmWave presence sensors can detect a person sitting still.",
+      "source": null
+    },
+    {
+      "id": "lock",
+      "title": "Smart locks",
+      "keywords": ["lock", "door", "security"],
+      "content": "Check door compatibility, a physical key or other backup entry, battery warnings and access logs.",
+      "source": null
+    },
+    {
+      "id": "thermostat",
+      "title": "Thermostats and air conditioning control",
+      "keywords": ["thermostat", "hvac", "air conditioner", "heating"],
+      "content": "Check compatibility with the HVAC system before choosing. Split systems often use infrared or manufacturer modules, while ducted systems may need a dedicated interface.",
+      "source": null
+    }
+  ]
+}

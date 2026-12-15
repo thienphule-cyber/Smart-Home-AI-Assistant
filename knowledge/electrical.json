@@ -1,0 +1,46 @@
+{
+  "category": "electrical",
+  "last_reviewed": "2026-12-15",
+  "sources": {
+    "nsw_licence": "https://www.nsw.gov.au/business-and-economy/licences-and-credentials/building-and-trade-licences-and-registrations/electrical",
+    "nsw_compliance": "https://www.nsw.gov.au/housing-and-construction/compliance-and-regulation/electricians/electrical-compliance-requirements",
+    "nsw_home": "https://www.nsw.gov.au/topics/electrical-safety/in-the-home"
+  },
+  "entries": [
+    {
+      "id": "licence_nsw",
+      "title": "Who can do electrical wiring work in NSW",
+      "keywords": ["licence", "electrician", "diy", "install", "wiring", "nsw"],
+      "content": "In NSW, electrical wiring work requires an electrical licence or certificate, regardless of cost. DIY electrical wiring is illegal and dangerous.",
+      "source": "nsw_licence"
+    },
+    {
+      "id": "wiring_rules",
+      "title": "Wiring Rules",
+      "keywords": ["as/nzs 3000", "standard", "compliance", "ccew"],
+      "content": "AS/NZS 3000 (Wiring Rules) is a key standard for electrical installations in Australia and New Zealand. NSW uses a Certificate of Compliance for Electrical Work (CCEW).",
+      "source": "nsw_compliance"
+    },
+    {
+      "id": "safety_switch",
+      "title": "Safety switches (RCD)",
+      "keywords": ["rcd", "safety switch", "switchboard", "shock"],
+      "content": "A safety switch (RCD) cuts power quickly when it detects current leaking to earth, reducing the risk of electric shock. A licensed electrician can check or install one.",
+      "source": "nsw_home"
+    },
+    {
+      "id": "mains",
+      "title": "Mains voltage in Australia",
+      "keywords": ["voltage", "230v", "50hz", "mains"],
+      "content": "The nominal low-voltage supply in Australia is 230 V AC single phase at 50 Hz. Devices must be rated for it and approved for sale in Australia.",
+      "source": null
+    },
+    {
+      "id": "elv",
+      "title": "Extra-low voltage",
+      "keywords": ["elv", "selv", "12v", "24v", "low voltage"],
+      "content": "Extra-low voltage means up to 50 V AC or 120 V ripple-free DC. Keep it properly separated from mains wiring. Low voltage does not remove fire risk from short circuits or overloads.",
+      "source": null
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Home AI Assistant</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=JetBrains+Mono&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="side">
+      <div class="brand">
+        <strong>Smart Home AI</strong>
+        <span>Self-hosted</span>
+      </div>
+      <nav class="modes" aria-label="Mode">
+        <button type="button" data-mode="chat" aria-pressed="true">Chat</button>
+        <button type="button" data-mode="recommend" aria-pressed="false">Recommend</button>
+        <button type="button" data-mode="analyse" aria-pressed="false">Analyse</button>
+      </nav>
+      <button type="button" id="new-chat" class="ghost">New conversation</button>
+      <p id="status" class="status" role="status">Checking model…</p>
+    </aside>
+
+    <main>
+      <div id="scroll" class="scroll">
+        <div class="column">
+          <section id="empty" class="empty">
+            <h1 id="title"></h1>
+            <p id="hint"></p>
+            <div id="examples" class="examples"></div>
+          </section>
+          <div id="log" class="log"></div>
+        </div>
+      </div>
+
+      <div class="dock column">
+        <form id="composer" class="composer">
+          <label for="input" class="sr-only">Message</label>
+          <textarea id="input" rows="1" maxlength="4000"></textarea>
+          <button type="submit" id="send">Send</button>
+        </form>
+        <p class="note">Answers can be wrong. Mains wiring needs a licensed electrician.</p>
+      </div>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
